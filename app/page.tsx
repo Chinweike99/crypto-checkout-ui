@@ -1,9 +1,9 @@
-import Image from "next/image";
+import { CryptoForm } from "@/components/feature/crypto-form";
 
 export default function Home() {
   return (
-    <div>
-      <h1>Home</h1>
-    </div>
+    <main>
+      <CryptoForm />
+    </main>
   );
 }
