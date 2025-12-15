@@ -92,8 +92,8 @@ export function CryptoForm() {
     )
 
     return (
-        <div className="flex min-h-screen items-center justify-center bg-[#2C2C2C] p-4 font-sans">
-            <Card className="relative w-full max-w-[640px] min-h-[758px] overflow-visible border border-gray-200 rounded-[30px] bg-white p-4 md:p-12">
+        <div className="flex min-h-screen items-center justify-center bg-[#1E1E1E]/80 p-4 font-sans">
+            <Card className="relative w-full max-w-[560px] overflow-visible border-none bg-white p-4 md:p-12">
                 {/* Floating Header Tabs - Visual trick to have them seemingly outside or just top */}
                 <div className="mb-8 flex justify-center">
                     <Tabs

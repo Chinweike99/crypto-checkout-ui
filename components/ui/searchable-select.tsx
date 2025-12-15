@@ -94,7 +94,7 @@ export function SearchableSelect({
                             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500 " />
                             <input
                                 type="text"
-                                className="w-full rounded-full border border-gray-200 py-2.5 pl-9 pr-4 text-sm font-medium outline-none placeholder:text-gray-500"
+                                className="w-full rounded-full border border-gray-200 bg-gray-50 py-2.5 pl-9 pr-4 text-sm font-medium text-[#013941] outline-none placeholder:font-normal placeholder:text-gray-400"
                                 placeholder="Search"
                                 value={search}
                                 onChange={(e) => setSearch(e.target.value)}
